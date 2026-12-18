@@ -74,7 +74,7 @@ button, .button { font: inherit; background: var(--brand); color: var(--brand-in
 button.secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
 button.link { background: none; color: var(--muted); padding: 0; text-decoration: underline; }
 button:disabled { opacity: .6; cursor: default; }
-.inline-form { display: flex; gap: .5rem; align-items: end; flex-wrap: wrap; }
+.inline-form { display: flex; gap: .5rem; align-items: flex-end; flex-wrap: wrap; }
 .inline-form label { min-width: 160px; }
 
 .alert { padding: .75rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
