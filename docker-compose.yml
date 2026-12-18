@@ -1,0 +1,14 @@
+# Local development database. Do not store real PHI here.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: yue
+      POSTGRES_PASSWORD: yue
+      POSTGRES_DB: yue_health
+    ports:
+      - "5432:5432"
+    volumes:
+      - yue-db:/var/lib/postgresql/data
+volumes:
+  yue-db:
